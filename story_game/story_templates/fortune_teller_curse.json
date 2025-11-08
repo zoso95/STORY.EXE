@@ -1,0 +1,99 @@
+{
+  "template_name": "The Fortune Teller's Curse",
+  "template_id": "fortune_teller_curse",
+  "description": "A dark prophecy sets events in motion, and you must unravel the curse before it's too late",
+  "suggested_genres": ["supernatural horror", "dark mystery", "gothic", "thriller"],
+  "estimated_length": "medium (9 nodes)",
+  "story_nodes": {
+    "1_the_reading": {
+      "act": 1,
+      "type": "inciting_incident",
+      "themes": ["curiosity", "foreboding", "disbelief"],
+      "purpose": "Receive the dark prophecy from the fortune teller",
+      "emotional_beats": ["intrigue", "unease", "dismissal"],
+      "required_elements": ["visit fortune teller", "hear the curse", "receive ominous warning"],
+      "min_choices": 1,
+      "leads_to": ["2_first_sign"]
+    },
+    "2_first_sign": {
+      "act": 1,
+      "type": "confirmation",
+      "themes": ["realization", "dread", "denial"],
+      "purpose": "First element of the prophecy comes true",
+      "emotional_beats": ["shock", "fear", "rationalization"],
+      "required_elements": ["undeniable coincidence", "growing belief", "seek answers"],
+      "min_choices": 2,
+      "leads_to": ["3_investigation"]
+    },
+    "3_investigation": {
+      "act": 1,
+      "type": "pursuit",
+      "themes": ["urgency", "research", "uncovering_past"],
+      "purpose": "Dig into the fortune teller's history and the curse's origins",
+      "emotional_beats": ["determination", "discovery", "mounting_horror"],
+      "required_elements": ["find historical connection", "meet someone else affected", "learn the rules"],
+      "min_choices": 2,
+      "leads_to": ["4_escalation"]
+    },
+    "4_escalation": {
+      "act": 2,
+      "type": "worsening",
+      "themes": ["acceleration", "stakes_rising", "isolation"],
+      "purpose": "The curse's effects intensify and spread",
+      "emotional_beats": ["panic", "desperation", "paranoia"],
+      "required_elements": ["affect loved ones", "time pressure increases", "trust no one"],
+      "min_choices": 2,
+      "leads_to": ["5_betrayal_or_ally"]
+    },
+    "5_betrayal_or_ally": {
+      "act": 2,
+      "type": "twist",
+      "themes": ["revelation", "trust", "deception"],
+      "purpose": "Discover unexpected ally or betrayal related to curse",
+      "emotional_beats": ["surprise", "reevaluation", "new_understanding"],
+      "required_elements": ["reveal hidden connection", "question everything", "gain crucial knowledge"],
+      "min_choices": 2,
+      "leads_to": ["6_dark_night"]
+    },
+    "6_dark_night": {
+      "act": 2,
+      "type": "crisis",
+      "themes": ["despair", "sacrifice", "point_of_no_return"],
+      "purpose": "Curse reaches its peak, seems impossible to break",
+      "emotional_beats": ["hopelessness", "loss", "final_resolve"],
+      "required_elements": ["devastating event", "discover terrible price", "decide to fight anyway"],
+      "min_choices": 1,
+      "leads_to": ["7_confrontation"]
+    },
+    "7_confrontation": {
+      "act": 3,
+      "type": "showdown",
+      "themes": ["courage", "supernatural", "breaking_chains"],
+      "purpose": "Face the source of the curse - the fortune teller or their legacy",
+      "emotional_beats": ["terror", "determination", "transcendence"],
+      "required_elements": ["confront supernatural force", "use knowledge gained", "moment of choice"],
+      "min_choices": 2,
+      "leads_to": ["8_resolution"]
+    },
+    "8_resolution": {
+      "act": 3,
+      "type": "aftermath",
+      "themes": ["consequence", "change", "scars"],
+      "purpose": "Deal with the outcome - broken curse and its lingering effects",
+      "emotional_beats": ["relief", "cost", "transformation"],
+      "required_elements": ["curse broken or embraced", "irrevocable change", "new understanding"],
+      "min_choices": 1,
+      "leads_to": ["9_epilogue"]
+    },
+    "9_epilogue": {
+      "act": 3,
+      "type": "reflection",
+      "themes": ["aftermath", "memory", "warning"],
+      "purpose": "Final reflection on the journey and its meaning",
+      "emotional_beats": ["bittersweet", "wisdom", "lingering_unease"],
+      "required_elements": ["show lasting impact", "hint at ongoing mystery", "meaningful closure"],
+      "min_choices": 0,
+      "leads_to": []
+    }
+  }
+}

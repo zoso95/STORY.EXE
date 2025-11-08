@@ -1,0 +1,89 @@
+{
+  "template_name": "The Romance",
+  "template_id": "romance",
+  "description": "Two people overcome obstacles to find love or learn to let go",
+  "suggested_genres": ["romance", "romantic comedy", "drama"],
+  "estimated_length": "medium (8 nodes)",
+  "story_nodes": {
+    "1_meet_cute": {
+      "act": 1,
+      "type": "introduction",
+      "themes": ["first_encounter", "initial_impression", "spark"],
+      "purpose": "Introduce both characters and their meeting",
+      "emotional_beats": ["attraction", "tension", "intrigue"],
+      "required_elements": ["memorable meeting", "show what attracts them", "hint at obstacle"],
+      "min_choices": 1,
+      "leads_to": ["2_getting_to_know_you"]
+    },
+    "2_getting_to_know_you": {
+      "act": 1,
+      "type": "exploration",
+      "themes": ["discovery", "vulnerability", "connection"],
+      "purpose": "Build relationship and reveal depths",
+      "emotional_beats": ["warmth", "openness", "growing_feelings"],
+      "required_elements": ["share personal stories", "find commonality", "moment of connection"],
+      "min_choices": 2,
+      "leads_to": ["3_complication"]
+    },
+    "3_complication": {
+      "act": 2,
+      "type": "obstacle",
+      "themes": ["external_barrier", "timing", "misunderstanding"],
+      "purpose": "Introduce obstacle to relationship",
+      "emotional_beats": ["frustration", "longing"],
+      "required_elements": ["reveal major obstacle", "creates distance"],
+      "min_choices": 1,
+      "leads_to": ["4_growing_closer"]
+    },
+    "4_growing_closer": {
+      "act": 2,
+      "type": "development",
+      "themes": ["overcoming_barriers", "intimacy", "trust"],
+      "purpose": "Relationship deepens despite obstacles",
+      "emotional_beats": ["hope", "passion", "joy"],
+      "required_elements": ["overcome one barrier", "vulnerable moment", "almost confession"],
+      "min_choices": 2,
+      "leads_to": ["5_major_conflict"]
+    },
+    "5_major_conflict": {
+      "act": 2,
+      "type": "crisis",
+      "themes": ["misunderstanding", "fear", "internal_barrier"],
+      "purpose": "Major fight or revelation threatens relationship",
+      "emotional_beats": ["hurt", "anger", "regret"],
+      "required_elements": ["serious conflict", "reveal deep fear", "push each other away"],
+      "min_choices": 2,
+      "leads_to": ["6_dark_moment"]
+    },
+    "6_dark_moment": {
+      "act": 2,
+      "type": "separation",
+      "themes": ["loss", "realization", "growth"],
+      "purpose": "Apart, each realizes what they've lost",
+      "emotional_beats": ["emptiness", "clarity", "determination"],
+      "required_elements": ["time apart", "personal growth", "decide to fight for love"],
+      "min_choices": 1,
+      "leads_to": ["7_grand_gesture"]
+    },
+    "7_grand_gesture": {
+      "act": 3,
+      "type": "declaration",
+      "themes": ["courage", "honesty", "risk"],
+      "purpose": "One or both make vulnerable declaration",
+      "emotional_beats": ["courage", "nervousness", "hope"],
+      "required_elements": ["honest confession", "risk rejection", "show they've changed"],
+      "min_choices": 2,
+      "leads_to": ["8_resolution"]
+    },
+    "8_resolution": {
+      "act": 3,
+      "type": "conclusion",
+      "themes": ["union", "acceptance", "new_beginning"],
+      "purpose": "Resolve relationship - together or apart",
+      "emotional_beats": ["relief", "joy", "contentment"],
+      "required_elements": ["clear decision", "show future", "emotional payoff"],
+      "min_choices": 0,
+      "leads_to": []
+    }
+  }
+}
