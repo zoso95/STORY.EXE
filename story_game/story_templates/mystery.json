@@ -1,0 +1,89 @@
+{
+  "template_name": "The Mystery",
+  "template_id": "mystery",
+  "description": "Uncover clues, interrogate suspects, and solve a central mystery",
+  "suggested_genres": ["detective", "noir", "thriller"],
+  "estimated_length": "medium (8 nodes)",
+  "story_nodes": {
+    "1_discovery_of_crime": {
+      "act": 1,
+      "type": "inciting_incident",
+      "themes": ["shock", "injustice", "questions"],
+      "purpose": "Present the central mystery",
+      "emotional_beats": ["intrigue", "determination"],
+      "required_elements": ["crime/mystery revealed", "initial confusion"],
+      "min_choices": 1,
+      "leads_to": ["2_initial_investigation"]
+    },
+    "2_initial_investigation": {
+      "act": 1,
+      "type": "exploration",
+      "themes": ["clues", "red_herrings", "establishing_suspects"],
+      "purpose": "Gather initial information and meet suspects",
+      "emotional_beats": ["curiosity", "suspicion"],
+      "required_elements": ["find 2-3 clues", "meet suspects"],
+      "min_choices": 2,
+      "leads_to": ["3_first_revelation"]
+    },
+    "3_first_revelation": {
+      "act": 1,
+      "type": "discovery",
+      "themes": ["breakthrough", "complication"],
+      "purpose": "Major clue changes understanding",
+      "emotional_beats": ["excitement", "new_questions"],
+      "required_elements": ["significant discovery", "case becomes more complex"],
+      "min_choices": 1,
+      "leads_to": ["4_deepening_investigation"]
+    },
+    "4_deepening_investigation": {
+      "act": 2,
+      "type": "pursuit",
+      "themes": ["pressure", "danger", "lies"],
+      "purpose": "Follow leads while facing obstacles",
+      "emotional_beats": ["frustration", "determination"],
+      "required_elements": ["uncover lies", "face danger or setback"],
+      "min_choices": 2,
+      "leads_to": ["5_false_solution"]
+    },
+    "5_false_solution": {
+      "act": 2,
+      "type": "misdirection",
+      "themes": ["wrong_answer", "doubt"],
+      "purpose": "Apparent solution proves incorrect",
+      "emotional_beats": ["disappointment", "renewed_focus"],
+      "required_elements": ["seemingly solve it", "discover you're wrong"],
+      "min_choices": 1,
+      "leads_to": ["6_dark_night"]
+    },
+    "6_dark_night": {
+      "act": 2,
+      "type": "crisis",
+      "themes": ["failure", "despair", "revelation"],
+      "purpose": "Lowest point leads to breakthrough",
+      "emotional_beats": ["defeat", "sudden_clarity"],
+      "required_elements": ["everything seems lost", "see pattern you missed"],
+      "min_choices": 1,
+      "leads_to": ["7_the_reveal"]
+    },
+    "7_the_reveal": {
+      "act": 3,
+      "type": "revelation",
+      "themes": ["truth", "confrontation", "justice"],
+      "purpose": "Discover the true culprit and motive",
+      "emotional_beats": ["shock", "satisfaction"],
+      "required_elements": ["all clues come together", "confront culprit"],
+      "min_choices": 2,
+      "leads_to": ["8_resolution"]
+    },
+    "8_resolution": {
+      "act": 3,
+      "type": "conclusion",
+      "themes": ["justice", "aftermath", "reflection"],
+      "purpose": "Wrap up loose ends and consequences",
+      "emotional_beats": ["closure", "bittersweet"],
+      "required_elements": ["justice served (or not)", "impact on characters"],
+      "min_choices": 0,
+      "leads_to": []
+    }
+  }
+}

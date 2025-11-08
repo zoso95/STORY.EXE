@@ -1,0 +1,69 @@
+{
+  "template_name": "The Tragedy",
+  "template_id": "tragedy",
+  "description": "A flawed protagonist's downfall through their own choices and circumstances",
+  "suggested_genres": ["drama", "historical", "literary"],
+  "estimated_length": "short (6 nodes)",
+  "story_nodes": {
+    "1_prosperity": {
+      "act": 1,
+      "type": "introduction",
+      "themes": ["success", "pride", "seeds_of_downfall"],
+      "purpose": "Establish character at their peak",
+      "emotional_beats": ["confidence", "subtle_warning"],
+      "required_elements": ["show success", "hint at fatal flaw"],
+      "min_choices": 1,
+      "leads_to": ["2_inciting_incident"]
+    },
+    "2_inciting_incident": {
+      "act": 1,
+      "type": "disruption",
+      "themes": ["temptation", "mistake", "hubris"],
+      "purpose": "Character makes crucial error",
+      "emotional_beats": ["decision", "first_consequences"],
+      "required_elements": ["pivotal choice", "flaw manifests"],
+      "min_choices": 2,
+      "leads_to": ["3_complication"]
+    },
+    "3_complication": {
+      "act": 2,
+      "type": "escalation",
+      "themes": ["attempts_to_fix", "making_it_worse"],
+      "purpose": "Attempts to resolve make things worse",
+      "emotional_beats": ["desperation", "deepening_trouble"],
+      "required_elements": ["try to fix situation", "complications multiply"],
+      "min_choices": 2,
+      "leads_to": ["4_point_of_no_return"]
+    },
+    "4_point_of_no_return": {
+      "act": 2,
+      "type": "crisis",
+      "themes": ["irrevocable_choice", "fate_sealed"],
+      "purpose": "Character commits to destructive path",
+      "emotional_beats": ["defiance", "dread"],
+      "required_elements": ["make choice that seals fate", "brief moment of clarity"],
+      "min_choices": 1,
+      "leads_to": ["5_catastrophe"]
+    },
+    "5_catastrophe": {
+      "act": 3,
+      "type": "climax",
+      "themes": ["downfall", "recognition", "suffering"],
+      "purpose": "Everything collapses",
+      "emotional_beats": ["devastation", "understanding"],
+      "required_elements": ["lose everything", "understand their role in it"],
+      "min_choices": 1,
+      "leads_to": ["6_aftermath"]
+    },
+    "6_aftermath": {
+      "act": 3,
+      "type": "resolution",
+      "themes": ["consequences", "reflection", "meaning"],
+      "purpose": "Show the final state and what remains",
+      "emotional_beats": ["sorrow", "catharsis"],
+      "required_elements": ["show impact on others", "find meaning in tragedy"],
+      "min_choices": 0,
+      "leads_to": []
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "template_name": "The Hero's Journey",
+  "template_id": "heros_journey",
+  "description": "The classic monomyth: a hero ventures forth, faces trials, and returns transformed",
+  "suggested_genres": ["fantasy", "sci-fi", "adventure"],
+  "estimated_length": "medium (11 nodes)",
+  "story_nodes": {
+    "1_ordinary_world": {
+      "act": 1,
+      "type": "introduction",
+      "themes": ["comfort", "routine", "foreshadowing"],
+      "purpose": "Establish normalcy and character",
+      "emotional_beats": ["familiarity", "subtle_tension"],
+      "required_elements": ["show daily life", "hint at coming change"],
+      "min_choices": 1,
+      "leads_to": ["2_call_to_adventure"]
+    },
+    "2_call_to_adventure": {
+      "act": 1,
+      "type": "inciting_incident",
+      "themes": ["disruption", "opportunity", "uncertainty"],
+      "purpose": "Present the challenge/quest",
+      "emotional_beats": ["shock", "intrigue"],
+      "required_elements": ["clear problem", "stakes"],
+      "min_choices": 1,
+      "leads_to": ["3_refusal_of_call", "3_meet_mentor"]
+    },
+    "3_refusal_of_call": {
+      "act": 1,
+      "type": "hesitation",
+      "themes": ["fear", "doubt", "attachment"],
+      "purpose": "Show reluctance and cost of inaction",
+      "emotional_beats": ["anxiety", "internal_conflict"],
+      "optional": true,
+      "min_choices": 1,
+      "leads_to": ["3_meet_mentor"]
+    },
+    "3_meet_mentor": {
+      "act": 1,
+      "type": "guidance",
+      "themes": ["wisdom", "preparation", "encouragement"],
+      "purpose": "Provide guidance and tools for journey",
+      "emotional_beats": ["hope", "determination"],
+      "required_elements": ["introduce mentor figure", "gift or advice"],
+      "min_choices": 1,
+      "leads_to": ["4_crossing_threshold"]
+    },
+    "4_crossing_threshold": {
+      "act": 1,
+      "type": "commitment",
+      "themes": ["courage", "transformation", "point_of_no_return"],
+      "purpose": "Hero commits to the journey",
+      "emotional_beats": ["resolve", "trepidation"],
+      "required_elements": ["clear decision", "leaving old world"],
+      "min_choices": 1,
+      "leads_to": ["5_tests_allies_enemies"]
+    },
+    "5_tests_allies_enemies": {
+      "act": 2,
+      "type": "exploration",
+      "themes": ["learning", "relationships", "challenges"],
+      "purpose": "Build skills, allies, and understanding",
+      "emotional_beats": ["struggle", "growth", "camaraderie"],
+      "required_elements": ["face obstacles", "make allies or enemies"],
+      "min_choices": 2,
+      "leads_to": ["6_approach_innermost_cave"]
+    },
+    "6_approach_innermost_cave": {
+      "act": 2,
+      "type": "preparation",
+      "themes": ["anticipation", "strategy", "gathering_strength"],
+      "purpose": "Prepare for major confrontation",
+      "emotional_beats": ["tension", "focus"],
+      "required_elements": ["identify the main challenge", "make plan"],
+      "min_choices": 1,
+      "leads_to": ["7_ordeal"]
+    },
+    "7_ordeal": {
+      "act": 2,
+      "type": "crisis",
+      "themes": ["survival", "sacrifice", "transformation"],
+      "purpose": "Face greatest fear/challenge",
+      "emotional_beats": ["desperation", "breakthrough"],
+      "required_elements": ["major confrontation", "apparent defeat or near-death"],
+      "min_choices": 2,
+      "leads_to": ["8_reward"]
+    },
+    "8_reward": {
+      "act": 2,
+      "type": "achievement",
+      "themes": ["success", "understanding", "power"],
+      "purpose": "Gain what was sought",
+      "emotional_beats": ["triumph", "relief", "realization"],
+      "required_elements": ["obtain goal or knowledge", "moment of victory"],
+      "min_choices": 1,
+      "leads_to": ["9_road_back"]
+    },
+    "9_road_back": {
+      "act": 3,
+      "type": "pursuit",
+      "themes": ["urgency", "consequence", "return"],
+      "purpose": "Return with the reward, facing complications",
+      "emotional_beats": ["renewed_danger", "determination"],
+      "required_elements": ["consequences emerge", "race against time"],
+      "min_choices": 1,
+      "leads_to": ["10_resurrection"]
+    },
+    "10_resurrection": {
+      "act": 3,
+      "type": "final_test",
+      "themes": ["rebirth", "mastery", "final_sacrifice"],
+      "purpose": "Final transformation and test",
+      "emotional_beats": ["climax", "transformation"],
+      "required_elements": ["use everything learned", "become new self"],
+      "min_choices": 2,
+      "leads_to": ["11_return_with_elixir"]
+    },
+    "11_return_with_elixir": {
+      "act": 3,
+      "type": "resolution",
+      "themes": ["restoration", "sharing_wisdom", "new_equilibrium"],
+      "purpose": "Return transformed, share benefit",
+      "emotional_beats": ["peace", "satisfaction", "bittersweet"],
+      "required_elements": ["show change", "benefit to world", "closure"],
+      "min_choices": 0,
+      "leads_to": []
+    }
+  }
+}
